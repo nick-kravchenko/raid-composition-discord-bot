@@ -1,0 +1,8 @@
+.git/
+.gitignore
+.gitlab-ci.yml
+.idea/
+.vscode/
+/target
+.env
+README.md

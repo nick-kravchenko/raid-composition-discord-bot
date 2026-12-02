@@ -1,0 +1,13 @@
+# Build output
+/target
+
+# Local environment files
+.env
+
+# IDEA files
+.idea/
+.vscode/
+
+# OS specific files
+.DS_Store
+Thumbs.db
