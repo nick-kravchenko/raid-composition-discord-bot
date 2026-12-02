@@ -23,7 +23,11 @@ use crate::{
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
     dotenvy::dotenv().ok();
-    env_logger::Builder::from_env(env_logger::Env::default().default_filter_or("info")).init();
+    // serenity logs every gateway span and heartbeat at info.
+    env_logger::Builder::from_env(
+        env_logger::Env::default().default_filter_or("info,serenity=warn,tracing::span=warn"),
+    )
+    .init();
 
     let config = Config::from_env()?;
     log::info!("configuration loaded: {config:?}");

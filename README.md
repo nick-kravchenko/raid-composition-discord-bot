@@ -41,7 +41,7 @@ Port `INTERNAL_PORT` (default `8090`), cluster-internal only.
 | `BACKEND_INTERNAL_URL` | `http://raid-composition-backend:8001` | Backend internal listener. |
 | `INTERNAL_PORT` | `8090` | Port of the bot's internal API. |
 | `FULL_SYNC_INTERVAL_SECS` | `21600` | Seconds between periodic full syncs (minimum 300). |
-| `RUST_LOG` | `info` | `env_logger` filter. |
+| `RUST_LOG` | `info,serenity=warn,tracing::span=warn` | `env_logger` filter; serenity is noisy at `info`. |
 
 The Discord application needs a Bot user with the **Server Members Intent** enabled. Run a single
 replica: one gateway session per token.
